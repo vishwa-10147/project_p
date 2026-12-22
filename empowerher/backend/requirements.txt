@@ -26,7 +26,7 @@ scikit-learn==1.9.1
 
 # Document OCR and PDF text extraction
 pillow==13.0.0
-pypdf==7.0.1
+pypdf==7.2.0
 onnxruntime==1.31.1
 rapidocr-onnxruntime==1.4.4
 
